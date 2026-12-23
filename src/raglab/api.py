@@ -1,6 +1,7 @@
 """Local research API for retrieval, evaluation, and human review."""
 
 from dataclasses import asdict
+from uuid import UUID
 
 from fastapi import FastAPI, HTTPException, Query
 
@@ -71,10 +72,10 @@ def create_app(runtime: Runtime | None = None) -> FastAPI:
         return [asdict(record) for record in runtime.feedback.pending_feedback(limit)]
 
     @app.patch("/feedback/{feedback_id}/review")
-    def review_feedback(feedback_id: str):
-        if not runtime.feedback.review_feedback(feedback_id):
+    def review_feedback(feedback_id: UUID):
+        if not runtime.feedback.review_feedback(str(feedback_id)):
             raise HTTPException(404, "Pending feedback not found")
-        return {"id": feedback_id, "reviewed": True}
+        return {"id": str(feedback_id), "reviewed": True}
 
     return app
 
