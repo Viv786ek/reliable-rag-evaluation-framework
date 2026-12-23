@@ -1,6 +1,7 @@
 """Human feedback and review queue, persisted in SQLite or PostgreSQL."""
 
 from dataclasses import dataclass
+from contextlib import closing
 from datetime import datetime, timezone
 import sqlite3
 from uuid import uuid4
@@ -39,14 +40,14 @@ class SQLiteFeedback:
         return connection
 
     def save_feedback(self, record: Feedback) -> None:
-        with self.connect() as connection:
+        with closing(self.connect()) as connection, connection:
             connection.execute("INSERT INTO feedback(id, question, answer, rating, notes, created_at) VALUES (?, ?, ?, ?, ?, ?)", record.as_tuple())
 
     def pending_feedback(self, limit: int) -> list[Feedback]:
-        with self.connect() as connection:
+        with closing(self.connect()) as connection, connection:
             rows = connection.execute("SELECT id, question, answer, rating, notes, created_at, reviewed FROM feedback WHERE reviewed = 0 ORDER BY created_at LIMIT ?", (limit,)).fetchall()
         return [Feedback(*row[:6], bool(row[6])) for row in rows]
 
     def review_feedback(self, feedback_id: str) -> bool:
-        with self.connect() as connection:
+        with closing(self.connect()) as connection, connection:
             return connection.execute("UPDATE feedback SET reviewed = 1 WHERE id = ? AND reviewed = 0", (feedback_id,)).rowcount == 1
