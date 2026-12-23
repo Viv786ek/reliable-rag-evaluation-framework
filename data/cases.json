@@ -1,0 +1,22 @@
+[
+  {"id":"q01","question":"How early should I book an international flight?","relevance":{"travel-book":3},"reference":"International flights should be booked 30 days in advance."},
+  {"id":"q02","question":"What is the domestic hotel reimbursement limit?","relevance":{"travel-hotel":3},"reference":"Hotel stays are reimbursed up to 180 USD per night for domestic trips."},
+  {"id":"q03","question":"How much can I claim for meals on international travel?","relevance":{"travel-meals":3},"reference":"International travel allows 85 USD per day."},
+  {"id":"q04","question":"Can I book first class rail tickets and claim them?","relevance":{"travel-rail":3},"reference":"First class requires written approval from the travel manager."},
+  {"id":"q05","question":"When must I submit my business trip expenses?","relevance":{"expense-submit":3,"expense-receipt":1},"reference":"Submit expense reports within 30 days of returning from a business trip."},
+  {"id":"q06","question":"What do I do if I lost a receipt for a 50 dollar expense?","relevance":{"expense-receipt":3},"reference":"If a receipt is missing, attach a signed declaration and obtain manager approval."},
+  {"id":"q07","question":"Which exchange rate applies to foreign expenses?","relevance":{"expense-currency":3},"reference":"Convert foreign expenses using the card statement exchange rate."},
+  {"id":"q08","question":"How many unused vacation days can I carry over?","relevance":{"leave-annual":3},"reference":"Up to five unused days may be carried into the next year."},
+  {"id":"q09","question":"When is a medical note needed for sick leave?","relevance":{"leave-sick":3},"reference":"A medical note is required after three consecutive days of absence."},
+  {"id":"q10","question":"How do I request annual leave and when?","relevance":{"leave-request":3,"leave-annual":1},"reference":"Request annual leave in the people portal at least two weeks before the first day."},
+  {"id":"q11","question":"How long is paid parental leave?","relevance":{"leave-parent":3},"reference":"Eligible employees receive 16 weeks of paid parental leave."},
+  {"id":"q12","question":"What approval is needed for a 300 dollar purchase?","relevance":{"purchase-low":3},"reference":"Purchases under 500 USD need manager approval."},
+  {"id":"q13","question":"Do we need supplier quotes for a 9000 USD purchase?","relevance":{"purchase-high":3},"reference":"Purchases above 5000 USD require three written supplier quotes."},
+  {"id":"q14","question":"How long does onboarding a new supplier take?","relevance":{"purchase-vendor":3},"reference":"Onboarding normally takes ten business days."},
+  {"id":"q15","question":"How far ahead can a meeting room be reserved?","relevance":{"fac-room":3},"reference":"Rooms can be booked up to 60 days ahead."},
+  {"id":"q16","question":"What notice does reception need for an office visitor?","relevance":{"fac-visitor":3},"reference":"Visitors must be registered with reception one business day in advance."},
+  {"id":"q17","question":"When does a parking reservation expire?","relevance":{"fac-parking":3},"reference":"Reservations open seven days ahead and expire at 10 am on the booked day."},
+  {"id":"q18","question":"What is the premium support first response target?","relevance":{"support-response":3,"support-hours":1},"reference":"Premium support targets a first response within two hours."},
+  {"id":"q19","question":"Can I get a refund for a subscription renewal?","relevance":{"support-refund":3},"reference":"Renewal payments are not refundable unless required by local law."},
+  {"id":"q20","question":"Where can an administrator export reports as CSV?","relevance":{"support-export":3},"reference":"Workspace administrators can export reports as CSV files from the reports page."}
+]
