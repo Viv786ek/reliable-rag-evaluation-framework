@@ -1,0 +1,31 @@
+name: Research prototype tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_DB: raglab_test
+          POSTGRES_USER: raglab
+          POSTGRES_PASSWORD: raglab_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U raglab -d raglab_test"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+    env:
+      RAGLAB_TEST_DATABASE_URL: postgresql://raglab:raglab_test@localhost:5432/raglab_test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -e '.[test]'
+      - run: python -m unittest discover -s tests -v
+      - run: python -m raglab.experiment --output results/ci.json
