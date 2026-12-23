@@ -22,3 +22,6 @@ raglab-experiment = "raglab.experiment:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+raglab = ["schema.sql"]
