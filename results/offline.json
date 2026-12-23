@@ -1,0 +1,1595 @@
+{
+  "metadata": {
+    "framework_version": "0.1.0",
+    "python": "3.12.10",
+    "dataset_sha256": "b3f7b0ca42ae527a02ed4313eb8ced4f35cdc49a0dee1a6ec9b028ae1bcdd72c",
+    "case_count": 20,
+    "backend": "memory",
+    "embedding": "hash",
+    "embedding_model": null,
+    "embedding_revision": null,
+    "cross_model": null,
+    "cross_revision": null,
+    "k": 3,
+    "candidates": 10,
+    "reranker": "overlap"
+  },
+  "variants": {
+    "lexical": {
+      "mean": {
+        "recall": 0.925,
+        "precision": 0.35,
+        "mrr": 0.9,
+        "ndcg": 0.9089589459927936,
+        "answer_relevance_f1": 0.626632160110421,
+        "groundedness": 1.0,
+        "unsupported_rate": 0.0,
+        "answer_coverage": 1.0
+      },
+      "cases": [
+        {
+          "case_id": "q01",
+          "ranked_ids": [
+            "travel-book",
+            "purchase-low",
+            "support-export"
+          ],
+          "answer": "International flights should be booked 30 days in advance.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q02",
+          "ranked_ids": [
+            "travel-hotel",
+            "travel-meals",
+            "expense-currency"
+          ],
+          "answer": "The daily travel meal allowance is 65 USD for domestic trips.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.33333333333333337,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q03",
+          "ranked_ids": [
+            "travel-meals",
+            "travel-rail",
+            "travel-book"
+          ],
+          "answer": "The daily travel meal allowance is 65 USD for domestic trips.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.2222222222222222,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q04",
+          "ranked_ids": [
+            "travel-rail",
+            "travel-book",
+            "purchase-vendor"
+          ],
+          "answer": "Standard class rail tickets are reimbursable on business trips.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.1111111111111111,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q05",
+          "ranked_ids": [
+            "expense-submit",
+            "purchase-vendor",
+            "fac-visitor"
+          ],
+          "answer": "Submit expense reports within 30 days of returning from a business trip.",
+          "metrics": {
+            "recall": 0.5,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 0.9173194127129571,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q06",
+          "ranked_ids": [
+            "expense-receipt",
+            "fac-access",
+            "expense-submit"
+          ],
+          "answer": "If a receipt is missing, attach a signed declaration and obtain manager approval.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q07",
+          "ranked_ids": [
+            "expense-currency",
+            "expense-receipt",
+            "fac-access"
+          ],
+          "answer": "Convert foreign expenses using the card statement exchange rate.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q08",
+          "ranked_ids": [
+            "fac-room",
+            "leave-annual",
+            "support-refund"
+          ],
+          "answer": "Rooms can be booked up to 60 days ahead.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575,
+            "answer_relevance_f1": 0.380952380952381,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q09",
+          "ranked_ids": [
+            "leave-sick",
+            "leave-parent",
+            "expense-receipt"
+          ],
+          "answer": "A medical note is required after three consecutive days of absence.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q10",
+          "ranked_ids": [
+            "leave-request",
+            "leave-annual",
+            "leave-parent"
+          ],
+          "answer": "Request annual leave in the people portal at least two weeks before the first day.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q11",
+          "ranked_ids": [
+            "leave-parent",
+            "leave-sick",
+            "leave-request"
+          ],
+          "answer": "Eligible employees receive 16 weeks of paid parental leave.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q12",
+          "ranked_ids": [
+            "expense-receipt",
+            "purchase-mid",
+            "travel-meals"
+          ],
+          "answer": "If a receipt is missing, attach a signed declaration and obtain manager approval.",
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0,
+            "answer_relevance_f1": 0.2,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q13",
+          "ranked_ids": [
+            "purchase-high",
+            "purchase-mid",
+            "purchase-low"
+          ],
+          "answer": "Purchases above 5000 USD require three written supplier quotes.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q14",
+          "ranked_ids": [
+            "purchase-vendor",
+            "leave-sick",
+            "purchase-mid"
+          ],
+          "answer": "New suppliers must submit a tax form and bank details to procurement.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q15",
+          "ranked_ids": [
+            "fac-room",
+            "fac-parking",
+            "support-refund"
+          ],
+          "answer": "Rooms can be booked up to 60 days ahead.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q16",
+          "ranked_ids": [
+            "purchase-low",
+            "fac-visitor",
+            "fac-access"
+          ],
+          "answer": "Report a lost office badge to reception.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575,
+            "answer_relevance_f1": 0.1111111111111111,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q17",
+          "ranked_ids": [
+            "fac-parking",
+            "leave-parent",
+            "fac-access"
+          ],
+          "answer": "Day parking must be reserved in the facilities calendar.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.17391304347826086,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q18",
+          "ranked_ids": [
+            "support-response",
+            "support-hours",
+            "leave-request"
+          ],
+          "answer": "Premium support targets a first response within two hours.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q19",
+          "ranked_ids": [
+            "support-refund",
+            "support-cancel",
+            "support-export"
+          ],
+          "answer": "Cancel a subscription from the billing page.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q20",
+          "ranked_ids": [
+            "support-export",
+            "purchase-low",
+            "expense-submit"
+          ],
+          "answer": "Workspace administrators can export reports as CSV files from the reports page.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        }
+      ]
+    },
+    "dense": {
+      "mean": {
+        "recall": 0.675,
+        "precision": 0.26666666666666666,
+        "mrr": 0.675,
+        "ndcg": 0.662902945384064,
+        "answer_relevance_f1": 0.5694246031746032,
+        "groundedness": 1.0,
+        "unsupported_rate": 0.0,
+        "answer_coverage": 1.0
+      },
+      "cases": [
+        {
+          "case_id": "q01",
+          "ranked_ids": [
+            "support-refund",
+            "purchase-mid",
+            "travel-meals"
+          ],
+          "answer": "International travel allows 85 USD per day.",
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0,
+            "answer_relevance_f1": 0.125,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q02",
+          "ranked_ids": [
+            "travel-meals",
+            "travel-hotel",
+            "support-cancel"
+          ],
+          "answer": "The daily travel meal allowance is 65 USD for domestic trips.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575,
+            "answer_relevance_f1": 0.33333333333333337,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q03",
+          "ranked_ids": [
+            "travel-meals",
+            "travel-rail",
+            "support-export"
+          ],
+          "answer": "The daily travel meal allowance is 65 USD for domestic trips.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.2222222222222222,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q04",
+          "ranked_ids": [
+            "travel-rail",
+            "support-response",
+            "support-hours"
+          ],
+          "answer": "Standard class rail tickets are reimbursable on business trips.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.1111111111111111,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q05",
+          "ranked_ids": [
+            "expense-submit",
+            "fac-visitor",
+            "leave-parent"
+          ],
+          "answer": "Submit expense reports within 30 days of returning from a business trip.",
+          "metrics": {
+            "recall": 0.5,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 0.9173194127129571,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q06",
+          "ranked_ids": [
+            "expense-receipt",
+            "fac-access",
+            "support-export"
+          ],
+          "answer": "If a receipt is missing, attach a signed declaration and obtain manager approval.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q07",
+          "ranked_ids": [
+            "expense-currency",
+            "expense-receipt",
+            "leave-annual"
+          ],
+          "answer": "Convert foreign expenses using the card statement exchange rate.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q08",
+          "ranked_ids": [
+            "leave-sick",
+            "travel-meals",
+            "fac-access"
+          ],
+          "answer": "Employees may take 10 paid sick days per year.",
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0,
+            "answer_relevance_f1": 0.28571428571428575,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q09",
+          "ranked_ids": [
+            "leave-sick",
+            "purchase-mid",
+            "fac-access"
+          ],
+          "answer": "A medical note is required after three consecutive days of absence.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q10",
+          "ranked_ids": [
+            "leave-annual",
+            "leave-request",
+            "leave-parent"
+          ],
+          "answer": "Request annual leave in the people portal at least two weeks before the first day.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.7098097413968655,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q11",
+          "ranked_ids": [
+            "leave-parent",
+            "fac-access",
+            "leave-sick"
+          ],
+          "answer": "Eligible employees receive 16 weeks of paid parental leave.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q12",
+          "ranked_ids": [
+            "purchase-mid",
+            "fac-access",
+            "expense-receipt"
+          ],
+          "answer": "If a receipt is missing, attach a signed declaration and obtain manager approval.",
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0,
+            "answer_relevance_f1": 0.2,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q13",
+          "ranked_ids": [
+            "purchase-high",
+            "expense-receipt",
+            "leave-sick"
+          ],
+          "answer": "Purchases above 5000 USD require three written supplier quotes.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q14",
+          "ranked_ids": [
+            "purchase-vendor",
+            "expense-receipt",
+            "fac-access"
+          ],
+          "answer": "New suppliers must submit a tax form and bank details to procurement.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q15",
+          "ranked_ids": [
+            "fac-room",
+            "fac-parking",
+            "fac-access"
+          ],
+          "answer": "Rooms can be booked up to 60 days ahead.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q16",
+          "ranked_ids": [
+            "fac-access",
+            "fac-room",
+            "leave-request"
+          ],
+          "answer": "Report a lost office badge to reception.",
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0,
+            "answer_relevance_f1": 0.1111111111111111,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q17",
+          "ranked_ids": [
+            "fac-access",
+            "expense-receipt",
+            "purchase-mid"
+          ],
+          "answer": "Report a lost office badge to reception.",
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0,
+            "answer_relevance_f1": 0.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q18",
+          "ranked_ids": [
+            "support-response",
+            "support-hours",
+            "support-cancel"
+          ],
+          "answer": "Premium support targets a first response within two hours.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q19",
+          "ranked_ids": [
+            "support-cancel",
+            "fac-access",
+            "fac-visitor"
+          ],
+          "answer": "Cancel a subscription from the billing page.",
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0,
+            "answer_relevance_f1": 0.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q20",
+          "ranked_ids": [
+            "support-export",
+            "fac-room",
+            "purchase-low"
+          ],
+          "answer": "Workspace administrators can export reports as CSV files from the reports page.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        }
+      ]
+    },
+    "hybrid": {
+      "mean": {
+        "recall": 0.875,
+        "precision": 0.3333333333333333,
+        "mrr": 0.825,
+        "ndcg": 0.8259959207412098,
+        "answer_relevance_f1": 0.607979797979798,
+        "groundedness": 1.0,
+        "unsupported_rate": 0.0,
+        "answer_coverage": 1.0
+      },
+      "cases": [
+        {
+          "case_id": "q01",
+          "ranked_ids": [
+            "travel-book",
+            "travel-meals",
+            "travel-hotel"
+          ],
+          "answer": "International flights should be booked 30 days in advance.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q02",
+          "ranked_ids": [
+            "travel-hotel",
+            "travel-meals",
+            "fac-access"
+          ],
+          "answer": "The daily travel meal allowance is 65 USD for domestic trips.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.33333333333333337,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q03",
+          "ranked_ids": [
+            "travel-meals",
+            "travel-rail",
+            "support-export"
+          ],
+          "answer": "The daily travel meal allowance is 65 USD for domestic trips.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.2222222222222222,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q04",
+          "ranked_ids": [
+            "travel-rail",
+            "support-response",
+            "fac-parking"
+          ],
+          "answer": "Standard class rail tickets are reimbursable on business trips.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.1111111111111111,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q05",
+          "ranked_ids": [
+            "expense-submit",
+            "fac-visitor",
+            "purchase-vendor"
+          ],
+          "answer": "Submit expense reports within 30 days of returning from a business trip.",
+          "metrics": {
+            "recall": 0.5,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 0.9173194127129571,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q06",
+          "ranked_ids": [
+            "expense-receipt",
+            "fac-access",
+            "expense-submit"
+          ],
+          "answer": "If a receipt is missing, attach a signed declaration and obtain manager approval.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q07",
+          "ranked_ids": [
+            "expense-currency",
+            "expense-receipt",
+            "purchase-vendor"
+          ],
+          "answer": "Convert foreign expenses using the card statement exchange rate.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q08",
+          "ranked_ids": [
+            "leave-sick",
+            "support-refund",
+            "expense-submit"
+          ],
+          "answer": "New subscriptions can be refunded within 14 days of purchase.",
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0,
+            "answer_relevance_f1": 0.1818181818181818,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q09",
+          "ranked_ids": [
+            "leave-sick",
+            "expense-receipt",
+            "leave-parent"
+          ],
+          "answer": "A medical note is required after three consecutive days of absence.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q10",
+          "ranked_ids": [
+            "leave-annual",
+            "leave-request",
+            "leave-parent"
+          ],
+          "answer": "Request annual leave in the people portal at least two weeks before the first day.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 0.7098097413968655,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q11",
+          "ranked_ids": [
+            "leave-parent",
+            "leave-sick",
+            "fac-access"
+          ],
+          "answer": "Eligible employees receive 16 weeks of paid parental leave.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q12",
+          "ranked_ids": [
+            "purchase-mid",
+            "expense-receipt",
+            "fac-access"
+          ],
+          "answer": "If a receipt is missing, attach a signed declaration and obtain manager approval.",
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0,
+            "answer_relevance_f1": 0.2,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q13",
+          "ranked_ids": [
+            "purchase-high",
+            "expense-receipt",
+            "purchase-mid"
+          ],
+          "answer": "Purchases above 5000 USD require three written supplier quotes.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q14",
+          "ranked_ids": [
+            "purchase-vendor",
+            "leave-sick",
+            "expense-receipt"
+          ],
+          "answer": "New suppliers must submit a tax form and bank details to procurement.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q15",
+          "ranked_ids": [
+            "fac-room",
+            "fac-parking",
+            "support-refund"
+          ],
+          "answer": "Rooms can be booked up to 60 days ahead.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q16",
+          "ranked_ids": [
+            "fac-access",
+            "fac-visitor",
+            "purchase-low"
+          ],
+          "answer": "Report a lost office badge to reception.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575,
+            "answer_relevance_f1": 0.1111111111111111,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q17",
+          "ranked_ids": [
+            "fac-access",
+            "fac-parking",
+            "expense-receipt"
+          ],
+          "answer": "Report a lost office badge to reception.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575,
+            "answer_relevance_f1": 0.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q18",
+          "ranked_ids": [
+            "support-response",
+            "support-hours",
+            "leave-request"
+          ],
+          "answer": "Premium support targets a first response within two hours.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q19",
+          "ranked_ids": [
+            "support-cancel",
+            "support-refund",
+            "expense-receipt"
+          ],
+          "answer": "Cancel a subscription from the billing page.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575,
+            "answer_relevance_f1": 0.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q20",
+          "ranked_ids": [
+            "support-export",
+            "purchase-low",
+            "fac-room"
+          ],
+          "answer": "Workspace administrators can export reports as CSV files from the reports page.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        }
+      ]
+    },
+    "hybrid+overlap": {
+      "mean": {
+        "recall": 0.925,
+        "precision": 0.35,
+        "mrr": 0.9,
+        "ndcg": 0.9089589459927936,
+        "answer_relevance_f1": 0.626632160110421,
+        "groundedness": 1.0,
+        "unsupported_rate": 0.0,
+        "answer_coverage": 1.0
+      },
+      "cases": [
+        {
+          "case_id": "q01",
+          "ranked_ids": [
+            "travel-book",
+            "purchase-low",
+            "support-export"
+          ],
+          "answer": "International flights should be booked 30 days in advance.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q02",
+          "ranked_ids": [
+            "travel-hotel",
+            "travel-meals",
+            "expense-currency"
+          ],
+          "answer": "The daily travel meal allowance is 65 USD for domestic trips.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.33333333333333337,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q03",
+          "ranked_ids": [
+            "travel-meals",
+            "support-export",
+            "travel-book"
+          ],
+          "answer": "The daily travel meal allowance is 65 USD for domestic trips.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.2222222222222222,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q04",
+          "ranked_ids": [
+            "travel-rail",
+            "expense-receipt",
+            "fac-parking"
+          ],
+          "answer": "Standard class rail tickets are reimbursable on business trips.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.1111111111111111,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q05",
+          "ranked_ids": [
+            "expense-submit",
+            "purchase-vendor",
+            "fac-visitor"
+          ],
+          "answer": "Submit expense reports within 30 days of returning from a business trip.",
+          "metrics": {
+            "recall": 0.5,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 0.9173194127129571,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q06",
+          "ranked_ids": [
+            "expense-receipt",
+            "expense-submit",
+            "fac-access"
+          ],
+          "answer": "If a receipt is missing, attach a signed declaration and obtain manager approval.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q07",
+          "ranked_ids": [
+            "expense-currency",
+            "expense-receipt",
+            "fac-access"
+          ],
+          "answer": "Convert foreign expenses using the card statement exchange rate.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q08",
+          "ranked_ids": [
+            "fac-room",
+            "leave-annual",
+            "support-refund"
+          ],
+          "answer": "Rooms can be booked up to 60 days ahead.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575,
+            "answer_relevance_f1": 0.380952380952381,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q09",
+          "ranked_ids": [
+            "leave-sick",
+            "expense-receipt",
+            "fac-access"
+          ],
+          "answer": "A medical note is required after three consecutive days of absence.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q10",
+          "ranked_ids": [
+            "leave-request",
+            "leave-annual",
+            "leave-parent"
+          ],
+          "answer": "Request annual leave in the people portal at least two weeks before the first day.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q11",
+          "ranked_ids": [
+            "leave-parent",
+            "leave-sick",
+            "expense-currency"
+          ],
+          "answer": "Eligible employees receive 16 weeks of paid parental leave.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q12",
+          "ranked_ids": [
+            "expense-receipt",
+            "purchase-mid",
+            "fac-access"
+          ],
+          "answer": "If a receipt is missing, attach a signed declaration and obtain manager approval.",
+          "metrics": {
+            "recall": 0.0,
+            "precision": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0,
+            "answer_relevance_f1": 0.2,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q13",
+          "ranked_ids": [
+            "purchase-high",
+            "purchase-mid",
+            "expense-receipt"
+          ],
+          "answer": "Purchases above 5000 USD require three written supplier quotes.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q14",
+          "ranked_ids": [
+            "purchase-vendor",
+            "leave-sick",
+            "purchase-high"
+          ],
+          "answer": "New suppliers must submit a tax form and bank details to procurement.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q15",
+          "ranked_ids": [
+            "fac-room",
+            "fac-parking",
+            "fac-visitor"
+          ],
+          "answer": "Rooms can be booked up to 60 days ahead.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q16",
+          "ranked_ids": [
+            "fac-access",
+            "fac-visitor",
+            "purchase-low"
+          ],
+          "answer": "Report a lost office badge to reception.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714575,
+            "answer_relevance_f1": 0.1111111111111111,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q17",
+          "ranked_ids": [
+            "fac-parking",
+            "expense-receipt",
+            "expense-submit"
+          ],
+          "answer": "Day parking must be reserved in the facilities calendar.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.17391304347826086,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q18",
+          "ranked_ids": [
+            "support-response",
+            "support-hours",
+            "expense-currency"
+          ],
+          "answer": "Premium support targets a first response within two hours.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.6666666666666666,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q19",
+          "ranked_ids": [
+            "support-refund",
+            "expense-receipt",
+            "support-cancel"
+          ],
+          "answer": "Cancel a subscription from the billing page.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 0.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        },
+        {
+          "case_id": "q20",
+          "ranked_ids": [
+            "support-export",
+            "purchase-low",
+            "expense-submit"
+          ],
+          "answer": "Workspace administrators can export reports as CSV files from the reports page.",
+          "metrics": {
+            "recall": 1.0,
+            "precision": 0.3333333333333333,
+            "mrr": 1.0,
+            "ndcg": 1.0,
+            "answer_relevance_f1": 1.0,
+            "groundedness": 1.0,
+            "unsupported_rate": 0.0,
+            "answer_coverage": 1.0
+          }
+        }
+      ]
+    }
+  }
+}
