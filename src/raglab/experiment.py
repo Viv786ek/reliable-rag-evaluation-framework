@@ -51,13 +51,14 @@ def run_experiment(runtime: Runtime, k: int, candidates: int, reranker_name: str
         results[name] = {"mean": averages, "cases": rows}
     digest = sha256()
     for filename in ("documents.json", "cases.json"):
-        digest.update((data_dir() / filename).read_bytes())
+        data = json.loads((data_dir() / filename).read_text(encoding="utf-8"))
+        digest.update(json.dumps(data, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8"))
     return {
         "metadata": {
             "framework_version": __version__, "python": platform.python_version(),
             "dataset_sha256": digest.hexdigest(), "case_count": len(cases),
             "backend": runtime.backend, "embedding": os.getenv("RAGLAB_EMBEDDING", "hash"),
-            "embedding_model": os.getenv("RAGLAB_EMBED_MODEL") if os.getenv("RAGLAB_EMBEDDING") == "sentence" else None,
+            "embedding_model": os.getenv("RAGLAB_EMBED_MODEL", "sentence-transformers/all-MiniLM-L6-v2") if os.getenv("RAGLAB_EMBEDDING") == "sentence" else None,
             "embedding_revision": os.getenv("RAGLAB_EMBED_REVISION"),
             "cross_model": os.getenv("RAGLAB_CROSS_MODEL", "cross-encoder/ms-marco-MiniLM-L-6-v2") if reranker_name == "cross" else None,
             "cross_revision": os.getenv("RAGLAB_CROSS_REVISION") if reranker_name == "cross" else None,
