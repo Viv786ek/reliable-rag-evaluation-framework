@@ -46,7 +46,7 @@ Seeding upserts the bundled documents. The database records the embedding config
 Install the optional models extra. The first run downloads public model weights and requires network access.
 
 ```powershell
-.\.venv\Scripts\python.exe -m pip install -e '.[models,test]'
+.\.venv\Scripts\python.exe -m pip install -c requirements-research.txt -e '.[models,test]'
 $env:RAGLAB_BACKEND = 'memory'
 $env:RAGLAB_EMBEDDING = 'sentence'
 $env:RAGLAB_EMBED_REVISION = '1110a243fdf4706b3f48f1d95db1a4f5529b4d41'
