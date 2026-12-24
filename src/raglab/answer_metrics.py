@@ -16,11 +16,13 @@ def groundedness(answer: str, contexts: list[Document]) -> dict[str, float | int
     claims = split_claims(answer)
     texts = [normalize(doc.text) for doc in contexts]
     supported = sum(any(f" {normalize(claim)} " in f" {text} " for text in texts) for claim in claims)
+    unsupported_rate = 1 - supported / len(claims) if claims else None
     return {
         "claims": len(claims),
         "supported_claims": supported,
         "groundedness": supported / len(claims) if claims else None,
-        "unsupported_rate": 1 - supported / len(claims) if claims else None,
+        "unsupported_rate": unsupported_rate,
+        "hallucination_proxy": unsupported_rate,
     }
 
 

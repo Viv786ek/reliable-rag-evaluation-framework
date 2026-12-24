@@ -22,6 +22,7 @@ class MetricTests(unittest.TestCase):
         result = groundedness("Flights need approval. Hotels cost 200 USD.", [doc])
         self.assertEqual(result["groundedness"], 0.5)
         self.assertEqual(result["unsupported_rate"], 0.5)
+        self.assertEqual(result["hallucination_proxy"], 0.5)
         self.assertIsNone(groundedness("", [doc])["groundedness"])
 
     def test_answer_proxies(self):
