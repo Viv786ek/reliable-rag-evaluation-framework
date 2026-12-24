@@ -24,7 +24,8 @@ class Runtime:
         if self.reranker_name == "overlap":
             return OverlapReranker()
         if self.reranker_name == "cross":
-            return CrossEncoderReranker(os.getenv("RAGLAB_CROSS_MODEL", "cross-encoder/ms-marco-MiniLM-L-6-v2"), os.getenv("RAGLAB_CROSS_REVISION"))
+            model = os.getenv("RAGLAB_CROSS_MODEL", "cross-encoder/ms-marco-MiniLM-L-6-v2")
+            return CrossEncoderReranker(os.getenv("RAGLAB_CROSS_MODEL_PATH", model), os.getenv("RAGLAB_CROSS_REVISION"))
         raise ValueError("RAGLAB_RERANKER must be overlap or cross")
 
 
@@ -35,7 +36,8 @@ def build_runtime(seed_memory: bool = True) -> Runtime:
     elif embedding == "sentence":
         model = os.getenv("RAGLAB_EMBED_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
         revision = os.getenv("RAGLAB_EMBED_REVISION")
-        embedder, embedding_id = SentenceEmbedder(model, revision), f"sentence:{model}@{revision or 'default'}"
+        source = os.getenv("RAGLAB_EMBED_MODEL_PATH", model)
+        embedder, embedding_id = SentenceEmbedder(source, revision), f"sentence:{model}@{revision or 'default'}"
     else:
         raise ValueError("RAGLAB_EMBEDDING must be hash or sentence")
     backend = os.getenv("RAGLAB_BACKEND", "memory")
