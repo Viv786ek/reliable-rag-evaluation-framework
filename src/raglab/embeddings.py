@@ -34,7 +34,7 @@ class SentenceEmbedder:
         from sentence_transformers import SentenceTransformer
 
         self.model = SentenceTransformer(model, revision=revision)
-        if self.model.get_sentence_embedding_dimension() != DIMENSION:
+        if self.model.get_embedding_dimension() != DIMENSION:
             raise ValueError(f"Embedding model must produce {DIMENSION} dimensions")
 
     def encode(self, text: str) -> list[float]:
