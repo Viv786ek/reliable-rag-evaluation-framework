@@ -2,6 +2,7 @@
 
 import argparse
 from hashlib import sha256
+from importlib.metadata import version
 import json
 import os
 from pathlib import Path
@@ -27,6 +28,7 @@ def evaluate_case(runtime: Runtime, case: Case, mode: str, k: int, candidates: i
         "answer_relevance_f1": answer_relevance(answer.text, case.reference),
         "groundedness": support["groundedness"],
         "unsupported_rate": support["unsupported_rate"],
+        "hallucination_proxy": support["hallucination_proxy"],
         "answer_coverage": float(bool(answer.text)),
     })
     return {"case_id": case.id, "ranked_ids": ids, "answer": answer.text, "metrics": metrics}
@@ -62,6 +64,8 @@ def run_experiment(runtime: Runtime, k: int, candidates: int, reranker_name: str
             "embedding_revision": os.getenv("RAGLAB_EMBED_REVISION"),
             "cross_model": os.getenv("RAGLAB_CROSS_MODEL", "cross-encoder/ms-marco-MiniLM-L-6-v2") if reranker_name == "cross" else None,
             "cross_revision": os.getenv("RAGLAB_CROSS_REVISION") if reranker_name == "cross" else None,
+            "model_libraries": {name: version(name) for name in ("sentence-transformers", "transformers", "torch")}
+                if reranker_name == "cross" or os.getenv("RAGLAB_EMBEDDING") == "sentence" else None,
             "k": k, "candidates": candidates, "reranker": reranker_name,
         },
         "variants": results,
