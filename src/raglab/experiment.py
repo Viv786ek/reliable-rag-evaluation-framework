@@ -61,7 +61,7 @@ def run_experiment(runtime: Runtime, k: int, candidates: int, reranker_name: str
             "dataset_sha256": digest.hexdigest(), "case_count": len(cases),
             "backend": runtime.backend, "embedding": os.getenv("RAGLAB_EMBEDDING", "hash"),
             "embedding_model": os.getenv("RAGLAB_EMBED_MODEL", "sentence-transformers/all-MiniLM-L6-v2") if os.getenv("RAGLAB_EMBEDDING") == "sentence" else None,
-            "embedding_revision": os.getenv("RAGLAB_EMBED_REVISION"),
+            "embedding_revision": os.getenv("RAGLAB_EMBED_REVISION") if os.getenv("RAGLAB_EMBEDDING") == "sentence" else None,
             "cross_model": os.getenv("RAGLAB_CROSS_MODEL", "cross-encoder/ms-marco-MiniLM-L-6-v2") if reranker_name == "cross" else None,
             "cross_revision": os.getenv("RAGLAB_CROSS_REVISION") if reranker_name == "cross" else None,
             "model_libraries": {name: version(name) for name in ("sentence-transformers", "transformers", "torch")}
