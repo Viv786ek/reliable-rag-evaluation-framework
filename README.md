@@ -1,5 +1,7 @@
 # Reliable RAG Evaluation Framework
 
+[![Research prototype tests](https://github.com/Viv786ek/reliable-rag-evaluation-framework/actions/workflows/tests.yml/badge.svg)](https://github.com/Viv786ek/reliable-rag-evaluation-framework/actions/workflows/tests.yml)
+
 A research prototype for comparing retrieval, reranking, and answer evaluation on a synthetic enterprise policy corpus. The FastAPI service runs offline by default and also supports PostgreSQL with pgvector and optional transformer models.
 
 ## Quick start
@@ -71,6 +73,8 @@ Send the request to `POST /search` or `POST /answer`. Use `POST /evaluate` to sc
 - [Architecture and API behavior](docs/architecture.md)
 - [Experiment protocol and metric definitions](docs/experiments.md)
 - [Technical research report](docs/research-report.md)
-- [Dataset](data/) and [recorded results](results/)
+- [Synthetic evaluation dataset](data/)
+- [Offline hashed-vector results](results/offline.json)
+- [Pinned transformer and cross-encoder results](results/transformer.json)
 
 This is a local research prototype. Review the [limitations](docs/research-report.md) before interpreting its scores or deploying it beyond a trusted environment.
