@@ -31,8 +31,10 @@ The extractive answerer selects a sentence from the retrieved passages and retur
 | `RAGLAB_DATABASE_URL` | PostgreSQL connection string when using the database backend |
 | `RAGLAB_EMBEDDING` | `hash` by default or `sentence` |
 | `RAGLAB_EMBED_MODEL` and `RAGLAB_EMBED_REVISION` | Sentence model name and optional revision |
+| `RAGLAB_EMBED_MODEL_PATH` | Optional local copy of the named sentence model |
 | `RAGLAB_RERANKER` | `overlap` by default or `cross` |
 | `RAGLAB_CROSS_MODEL` and `RAGLAB_CROSS_REVISION` | Cross-encoder name and optional revision |
+| `RAGLAB_CROSS_MODEL_PATH` | Optional local copy of the named cross-encoder |
 | `RAGLAB_FEEDBACK_PATH` | SQLite file path in memory mode |
 | `RAGLAB_DATA_DIR` | Override the directory containing the two dataset JSON files |
 
