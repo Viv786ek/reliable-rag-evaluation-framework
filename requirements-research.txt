@@ -1,0 +1,5 @@
+# Constraints for the recorded transformer experiment.
+sentence-transformers==5.7.0
+transformers==5.27.1
+torch==2.16.0
+numpy==2.5.5
